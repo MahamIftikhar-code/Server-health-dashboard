@@ -16,6 +16,4 @@ bash health_check.sh
 
 ## Sample Output
 ## Output Screenshot
-![Health Check Output][def]
-
-[def]: screenshots/output.png
+![Health Check Output](screenshots/output.png.png)
