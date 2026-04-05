@@ -1,4 +1,4 @@
-# Server-health-dashboard
+
 # Server Health Dashboard 
 
 Automated server health monitoring script using Bash.
@@ -15,3 +15,7 @@ bash health_check.sh
 ```
 
 ## Sample Output
+## Output Screenshot
+![Health Check Output][def]
+
+[def]: screenshots/output.png
