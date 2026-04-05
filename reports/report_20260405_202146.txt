@@ -1,0 +1,14 @@
+SERVER HEALTH REPORT
+Date: 2026-04-05 20:21:40
+================================
+CPU: 34%
+Memory: 6271MB used of 8073MB
+Disk:
+C:                  92G   88G  4.0G  96% /c
+================================
+Top Processes:
+smss.exe                       388 Services                   0        996 K
+opera.exe                    14288 Console                   16    433,332 K
+opera.exe                    15712 Console                   16    379,548 K
+opera.exe                     8456 Console                   16    309,848 K
+msedgewebview2.exe            2732 Console                   16    304,296 K
